@@ -11,12 +11,9 @@
 </p>
 
 <!-- Contact badges -->
-<!-- TODO: 換成你自己的連結 -->
 <p align="center">
   <a href="https://github.com/TitansSakai"><img src="https://img.shields.io/badge/GitHub-TitansSakai-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="GitHub" /></a>
-  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-Contact-00D4FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/your-id"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn" /></a>
-  <a href="https://x.com/your-id"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=0d1117" alt="X" /></a>
+  <a href="mailto:titans.way@lumatrix.dev"><img src="https://img.shields.io/badge/Email-Contact-00D4FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" /></a>
 </p>
 
 ---
