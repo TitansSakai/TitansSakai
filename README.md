@@ -37,26 +37,6 @@ const titansSakai = {
   </a>
 </p>
 
-## 📌 Featured Projects
-
-<!-- TODO: 把 repo=... 換成你實際的 repo 名稱 -->
-<p align="center">
-  <a href="https://github.com/TitansSakai/project-one">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=TitansSakai&repo=project-one&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&icon_color=00d4ff" alt="project-one" />
-  </a>
-  <a href="https://github.com/TitansSakai/project-two">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=TitansSakai&repo=project-two&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&icon_color=00d4ff" alt="project-two" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/TitansSakai/project-three">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=TitansSakai&repo=project-three&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&icon_color=00d4ff" alt="project-three" />
-  </a>
-  <a href="https://github.com/TitansSakai/project-four">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=TitansSakai&repo=project-four&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&icon_color=00d4ff" alt="project-four" />
-  </a>
-</p>
-
 <!-- Footer -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:302b63,100:0f0c29&height=120&section=footer" alt="footer" />
