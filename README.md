@@ -6,7 +6,7 @@
 <!-- Typing tagline -->
 <p align="center">
   <a href="https://github.com/TitansSakai">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+TitansSakai+%F0%9F%91%8B;Security+Engineer+%F0%9F%9B%A1%EF%B8%8F;Full-Stack+Developer+%F0%9F%92%BB;Systems+Engineer+%C2%B7+Hardware+Planning+%F0%9F%96%A5%EF%B8%8F;Physician+%F0%9F%A9%BA" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+TitansSakai+%F0%9F%91%8B;Security+Engineer+%F0%9F%9B%A1%EF%B8%8F;Full-Stack+Developer+%F0%9F%92%BB;Systems+Engineer+%C2%B7+Hardware+Planning+%F0%9F%96%A5%EF%B8%8F;Physician+%C2%B7+Cardiothoracic+Surgery+%F0%9F%AB%80" alt="Typing SVG" />
   </a>
 </p>
 
@@ -26,7 +26,7 @@ const titansSakai = {
     "Security Engineer",
     "Full-Stack Developer",
     "Systems Engineer (incl. hardware planning)",
-    "Physician",
+    "Physician (Cardiothoracic Surgery)",
   ],
   stack: ["TypeScript", "Go", "Python", "React", "Docker", "AWS", "Linux", "Kali Linux"],
 };
