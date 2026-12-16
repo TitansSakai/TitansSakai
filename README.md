@@ -1,12 +1,12 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00d4ff&height=220&section=header&text=TitansSakai&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20%C2%B7%20Cloud%20%C2%B7%20DevOps&descAlignY=58&descSize=18&animation=fadeIn" alt="TitansSakai banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00d4ff&height=220&section=header&text=TitansSakai&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Security%20%C2%B7%20Full-Stack%20%C2%B7%20Systems%20%C2%B7%20Medical%20Research&descAlignY=58&descSize=18&animation=fadeIn" alt="TitansSakai banner" />
 </p>
 
 <!-- Typing tagline -->
 <p align="center">
   <a href="https://github.com/TitansSakai">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+TitansSakai+%F0%9F%91%8B;Building+scalable+systems+with+Go+%26+TypeScript;Shipping+to+the+cloud+with+Docker+%26+AWS;Always+learning%2C+always+building." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+TitansSakai+%F0%9F%91%8B;Security+Engineer+%F0%9F%9B%A1%EF%B8%8F;Full-Stack+Developer+%F0%9F%92%BB;Systems+Engineer+%C2%B7+Hardware+Planning+%F0%9F%96%A5%EF%B8%8F;Medical+Researcher+%F0%9F%A7%AC" alt="Typing SVG" />
   </a>
 </p>
 
@@ -22,10 +22,13 @@
 
 ```ts
 const titansSakai = {
-  role: "Software Engineer",
-  focus: ["Backend", "Cloud Native", "Developer Experience"],
+  roles: [
+    "Security Engineer",
+    "Full-Stack Developer",
+    "Systems Engineer (incl. hardware planning)",
+    "Medical Researcher",
+  ],
   stack: ["TypeScript", "Go", "React", "Docker", "AWS"],
-  currently: "Building things that scale 🚀",
 };
 ```
 
