@@ -28,7 +28,7 @@ const titansSakai = {
     "Systems Engineer (incl. hardware planning)",
     "Physician",
   ],
-  stack: ["TypeScript", "Go", "React", "Docker", "AWS"],
+  stack: ["TypeScript", "Go", "Python", "React", "Docker", "AWS", "Linux", "Kali Linux"],
 };
 ```
 
@@ -36,7 +36,7 @@ const titansSakai = {
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,go,react,docker,aws&theme=dark&perline=5" alt="Tech stack: TypeScript, Go, React, Docker, AWS" />
+    <img src="https://skillicons.dev/icons?i=ts,go,py,react,docker,aws,linux,kali&theme=dark&perline=8" alt="Tech stack: TypeScript, Go, Python, React, Docker, AWS, Linux, Kali Linux" />
   </a>
 </p>
 
